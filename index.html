@@ -1,121 +1,716 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, minimum-scale=1">
-  
-    <title>대신탁송</title>
-    <link rel="icon" href="./favicon-16x16.png" type="image/png"> <!-- 변환한 이미지 경로 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>대신탁송 | 차량 탁송 · 대리운전 — 카드탁송대리운전</title>
+  <meta name="description" content="대신탁송은 전국 차량탁송 전문 업체입니다. 승용차·트럭·특수차량·군용·전술차량·카캐리어·소방차·솔라티·스타리아·카운티 차량·렉카 탁송까지. 대리운전은 카드탁송대리운전 1588-1167.">
+  <meta name="keywords" content="차량탁송, 대신탁송, 전국 차량탁송, 군용차량탁송, 전술차량탁송, 특수차량탁송, 카캐리어, 렉카탁송, 대리운전, 카드탁송대리운전">
+  <meta name="theme-color" content="#0d0d0f">
+  <meta name="format-detection" content="telephone=no">
 
-    <script src="https://kit.fontawesome.com/103d787f99.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
-  <script src="js/js.js"></script>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="대신탁송">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="대신탁송 | 차량 탁송 · 대리운전 — 카드탁송대리운전">
+  <meta property="og:description" content="차량 탁송은 대신탁송 010-7759-0652, 대리운전은 카드탁송대리운전 1588-1167. 취급 차종 실사 갤러리와 5단계 안전 절차.">
+  <meta property="og:image" content="./assets/hero-road-1920.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="대신탁송 | 차량 탁송 · 대리운전 — 카드탁송대리운전">
+  <meta name="twitter:description" content="차량 탁송은 대신탁송 010-7759-0652, 대리운전은 카드탁송대리운전 1588-1167.">
+  <meta name="twitter:image" content="./assets/hero-road-1920.jpg">
+
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/favicon.ico" sizes="any">
+  <link rel="icon" href="./assets/favicon-16x16.png" sizes="16x16" type="image/png">
+  <link rel="icon" href="./assets/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="./assets/favicon-48x48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="./assets/favicon-192x192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" sizes="180x180">
+
+  <link rel="preload" as="image" href="./assets/hero-road-1920.jpg" imagesrcset="./assets/hero-road-960.jpg 960w, ./assets/hero-road-1920.jpg 1920w" imagesizes="100vw">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap">
+  <link rel="stylesheet" href="./css/style.css">
+  <script>document.documentElement.classList.add("js-reveal");</script>
 </head>
-<body>
-  <div class="header-nav">
-    <ul><li class="nav-item" data-action="refresh"><i class="fa-solid fa-car"></i><b>대신</b>탁송서비스</li></ul>
-    <ul>
-      <li class="nav-item" data-target="mainContent">차량탁송</li>
-      <li class="nav-item" data-target="expContent">탁송절차</li>
-      <li class="nav-item" data-target="serviceSection">유지보수</li>
-      <li class="nav-item" data-target="priceSection">가격정보</li>
-      <li class="nav-item" data-action="call"><i class="fa-solid fa-phone"></i>전화연결</li>
-    </ul>
-  </div>
-  <div class="blur-background">
-    <div class="content">
-      <h1>대신탁송 서비스</h1>
-      <p>대신탁송 서비스는 차량탁송의</p> 
-      <p>전반적인 서비스를 제공합니다.</p>
-      <p>전 지역 탁송서비스 No.1</p>
-      <p class="phone-number" id="phoneNumber"><span>010-7759-0652</span></p>
-    </div>
-  </div>
+<body id="top">
+  <a class="skip-link" href="#main">본문 바로가기</a>
 
-    <div class="main-content" id="mainContent">
-      <ul class="exp">
-        <li class="exp-item">차량 탁송</li>
-        <li>차량을 집이나 목적지로 보내야할 때</li>
-      <li>차량사고 후 정비 센터로 차량을 입,출고 할때</li>
-      <li>공매, 경매 구입하신 차량을 받고자 할때</li>
-      <li>차량을 신속하게 이동시키고자 할때</li>
-      <li>트럭, 화물, 각종 특수차량 탁송 경력 보유</li>
-     </ul>
+  <!-- 스크롤 진행 바 (샴페인 골드) -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
 
+  <!-- ============================== 헤더 ============================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="대신탁송 홈으로">
+        <span class="brand-mark" aria-hidden="true">DS</span>
+        <span class="brand-name">대신탁송<small>DAESHIN TAKSONG</small></span>
+      </a>
 
-    </div>
-    <div class="exp-last">
-      <div class="exp-last-content">
-      <h1>군용 차량탁송</h1>
-      <p>각종 군용 차량탁송 경력</p>
-      <p class="ex">*각종 전술차량 가능</p>
-      <p>보안규정 준수</p>
-      <p>군 친화적 탁송 서비스</p>
-    </div>
-    </div>
-<div class="exp-content" id="expContent">
-    <div class="ti2">
-      탁송 서비스 절차
-    </div>
-    <ul class="exp-main">
-      <li><p>1.시간예약/기사님배치</p></li>
-      <li><p>2.차량검수 및 인수</p></li>
-      <li><p>3.차량탁송</p></li>
-      <li><p>4.차량인계/탁송료 결제</p></li>
-      <li><p>5.고객님께 완료 보고</p></li>
-    </ul>
-  </div>
+      <nav class="nav-desktop" aria-label="주요 메뉴">
+        <a class="nav-link" href="#services">차량탁송</a>
+        <a class="nav-link" href="#showroom">차종갤러리</a>
+        <a class="nav-link" href="#military">군용탁송</a>
+        <a class="nav-link" href="#daeri">대리운전</a>
+        <a class="nav-link" href="#process">진행절차</a>
+        <a class="nav-link" href="#safety">안전·보험</a>
+      </nav>
 
+      <div class="header-actions">
+        <a class="btn btn-outline-gold header-phone" href="tel:01077590652">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="header-phone-text"><small>탁송 전화</small><strong data-cfg="contact.phoneDisplay">010-7759-0652</strong></span>
+        </a>
+        <a class="btn btn-gold header-app" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4.5v15l12-7.5z"/></svg>
+          앱으로 접수하기
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
 
+    <div class="mobile-menu" id="mobileMenu">
+      <nav class="container" aria-label="모바일 메뉴">
+        <a href="#services">차량탁송 <span aria-hidden="true">→</span></a>
+        <a href="#showroom">차종갤러리 <span aria-hidden="true">→</span></a>
+        <a href="#military">군용탁송 <span aria-hidden="true">→</span></a>
+        <a href="#daeri">대리운전 <span aria-hidden="true">→</span></a>
+        <a href="#process">진행절차 <span aria-hidden="true">→</span></a>
+        <a href="#safety">안전·보험 <span aria-hidden="true">→</span></a>
+        <div class="mobile-menu-cta">
+          <a class="btn btn-outline-gold" href="tel:01077590652">탁송 전화 010-7759-0652</a>
+          <a class="btn btn-outline-gold" href="tel:15881167">대리운전 1588-1167</a>
+          <a class="btn btn-gold btn-block" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer">카드탁송대리운전 앱 설치 · 접수</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-<section class="service-section" id="serviceSection">
-    <div class="service-title">
-      대신탁송의 사고관리는 엄격한 관리체계를 갖추고 있습니다.
-    </div>
-    <ul>
-      <li>고객의 사고처리가 끝날때까지 해당 기사와의 사고처리가 완벽하게 이루어질 수 있도록 연결 지원합니다.</li>
-      <li>해당 사고 기사는 사내 안전교육을 재실시 합니다</li>
-    </ul>
-  </section>
+  <main id="main">
+    <!-- ============================== 히어로 ============================== -->
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-bg" id="heroBg" aria-hidden="true">
+        <img src="./assets/hero-road-1920.jpg"
+             srcset="./assets/hero-road-960.jpg 960w, ./assets/hero-road-1920.jpg 1920w"
+             sizes="100vw" width="1920" height="1280" alt="" fetchpriority="high">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
 
-  <div class="price-section" id="priceSection">
-    <h2>주소 검색 및 거리 측정</h2>
-    <p>출발지와 도착지의 주소를 입력하여 차량이동 거리를 확인하시고, 거리를 입력하여 가격을 계산해보세요.</p>
-    <p>현재 가격은 1톤 차량 기준으로, 차량의 종류 및, 상황에 따라<br> 가격이 다르오니 참고하세요.</p>
-     <p>*모바일 버전에서는 거리 입력만 가능 합니다.</p>
-    <div class="desktop-only">
-      <label for="txtStartAddress1">출발지 주소:</label>
-      <input type="text" id="txtStartAddress1" placeholder="출발지 주소 입력" onclick="openDaumPostcode('start')">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light hero-seq" style="--d: 100ms"><span class="eyebrow-line" aria-hidden="true"></span>PREMIUM TRANSPORT · DAESHIN</p>
+          <h1 id="heroTitle" class="hero-title">
+            <span class="hero-line"><span style="--d: 240ms">차량 탁송도, 대리운전도</span></span>
+            <span class="hero-line"><span style="--d: 400ms"><em class="gold-text">대신탁송</em>이 끝까지</span></span>
+          </h1>
+          <p class="hero-lead hero-seq" style="--d: 600ms">전국 차량탁송 <strong>대신탁송</strong>과 대리운전 <strong>카드탁송대리운전</strong>을 한 곳에서.<br class="pc-only"> 전 지역 배차와 책임 있는 사고관리로 안전하고 품격 있게 옮깁니다.</p>
+          <ul class="hero-badges hero-seq" style="--d: 720ms" aria-label="핵심 강점">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>전 지역 배차</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>5단계 안전 절차</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>책임 안전관리</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>카드결제 · 법인 월말정산</li>
+          </ul>
+        </div>
+
+        <div class="hero-panel hero-seq" style="--d: 860ms" aria-label="빠른 상담">
+          <a class="hero-contact hero-contact-takosng" href="tel:01077590652">
+            <span class="hc-top"><span class="hc-tag">01 · 차량 탁송</span><span class="hc-arrow" aria-hidden="true">→</span></span>
+            <strong class="hc-name">대신탁송</strong>
+            <span class="hc-num">010-7759-0652</span>
+            <span class="hc-sub">전화 한 통으로 탁송 접수</span>
+          </a>
+          <a class="hero-contact hero-contact-daeri" href="tel:15881167">
+            <span class="hc-top"><span class="hc-tag">02 · 대리운전</span><span class="hc-arrow" aria-hidden="true">→</span></span>
+            <strong class="hc-name">카드탁송대리운전</strong>
+            <span class="hc-num">1588-1167</span>
+            <span class="hc-sub">카드결제 · 법인 월말정산 가능</span>
+          </a>
+          <a class="btn btn-gold btn-lg btn-shine btn-app-pulse hero-app-cta" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4.5v15l12-7.5z"/></svg>
+            <span class="hero-app-text"><small>GOOGLE PLAY</small><strong>카드탁송대리운전 앱 설치 · 접수</strong></span>
+          </a>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#services" aria-label="아래로 스크롤"><span aria-hidden="true"></span>SCROLL</a>
+    </section>
+
+    <!-- ============================== 신뢰 바 ============================== -->
+    <section class="trust-bar" aria-label="주요 안내">
+      <div class="container trust-grid" data-stagger>
+        <div class="trust-item"><span class="trust-i" aria-hidden="true">01</span><strong class="trust-k">전 지역 배차</strong><span class="trust-d">전국 어디든 탁송 접수</span></div>
+        <div class="trust-item"><span class="trust-i" aria-hidden="true">02</span><strong class="trust-k">맞춤 견적</strong><span class="trust-d">차종·구간별 견적 안내</span></div>
+        <div class="trust-item"><span class="trust-i" aria-hidden="true">03</span><strong class="trust-k">5단계 절차</strong><span class="trust-d">접수부터 완료 보고까지</span></div>
+        <div class="trust-item"><span class="trust-i" aria-hidden="true">04</span><strong class="trust-k">책임 안전관리</strong><span class="trust-d">사고처리 완료까지 연결 지원</span></div>
+      </div>
+    </section>
+
+    <!-- ============================== 차량 탁송 ============================== -->
+    <section class="section section-services" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow eyebrow-light"><span>01</span>VEHICLE TRANSPORT</p>
+          <h2 id="servicesTitle">차량 탁송 <em class="gold-text">대신탁송</em></h2>
+          <p class="section-desc">차량 종류와 이동 목적에 맞춰 탁송합니다. 대신탁송은 차량탁송의 전반적인 서비스를 제공합니다.</p>
+        </header>
+
+        <div class="service-grid" data-stagger>
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+            <h3>승용 · 일반 로드탁송</h3>
+            <p>차량을 집이나 목적지로 보내야 할 때. 원하는 곳까지 안전하게 옮겨 드립니다.</p>
+            <ul class="service-tags"><li>자택·목적지 이동</li><li>승용차·수입차</li></ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>
+            <h3>트럭 · 화물 · 특수차량</h3>
+            <p>트럭, 화물, 각종 특수차량 탁송 경력을 보유하고 있습니다.</p>
+            <ul class="service-tags"><li>트럭·화물</li><li>특수차량</li></ul>
+          </article>
+
+          <article class="service-card is-military">
+            <span class="service-num">03</span>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m12 8 1.1 2.3 2.5.4-1.8 1.8.4 2.5-2.2-1.2-2.2 1.2.4-2.5L8.4 10.7l2.5-.4z"/></svg></span>
+            <h3>군용 · 전술차량</h3>
+            <p>각종 군용 차량탁송 경력 · 각종 전술차량 가능. 보안규정을 준수하는 군 친화적 탁송 서비스입니다.</p>
+            <ul class="service-tags"><li>군용·전술차량</li><li>보안규정 준수</li></ul>
+            <a class="service-link" href="#military">군용·전술차량 탁송 자세히 보기 <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+            <h3>신속 · 장거리 전국 배차</h3>
+            <p>차량을 신속하게 이동시켜야 할 때. 전 지역 배차로 장거리도 맡겨 주세요.</p>
+            <ul class="service-tags"><li>신속 배차</li><li>장거리</li></ul>
+          </article>
+        </div>
+
+        <div class="services-foot" data-reveal>
+          <p>차종과 출발지·도착지를 알려주시면 맞춤 견적을 안내해 드립니다.</p>
+          <div class="services-foot-actions">
+            <a class="btn btn-gold btn-lg btn-shine" href="tel:01077590652">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              탁송 전화 010-7759-0652
+            </a>
+            <a class="btn btn-outline-gold btn-lg" href="#showroom">취급 차종 갤러리 보기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 차종 갤러리 ============================== -->
+    <section class="section section-gallery" id="showroom" aria-labelledby="showroomTitle">
+      <div class="container">
+        <header class="section-head centered" data-reveal>
+          <p class="eyebrow eyebrow-dark"><span>02</span>VEHICLE GALLERY</p>
+          <h2 id="showroomTitle">취급 차종 <em class="gold-text-dark">갤러리</em></h2>
+          <p class="section-desc">대신탁송이 탁송하는 모든 차종을 실사 사진으로 확인하세요. 카드를 누르면 크게 볼 수 있습니다.</p>
+        </header>
+
+        <div class="gallery-grid" id="galleryGrid" data-stagger>
+          <article class="v-card v-card-wide" tabindex="0" role="button" aria-label="승용차 일반·수입차 사진 크게 보기" data-lightbox data-num="01" data-title="승용차 · 일반/수입차" data-desc="자택·목적지까지 세단·SUV·수입차를 안전하게 로드탁송합니다. 원하는 곳까지 차량을 옮겨 드립니다." data-tags="세단·SUV|수입차|자택·목적지 이동" data-credit="대신탁송 제공" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/showroom-sedan.jpg" alt="어두운 스튜디오 조명 아래 놓인 검은색 고급 승용차" width="1200" height="675" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">01</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>승용차 <span>일반/수입차</span></h3>
+                <p>자택·목적지까지 세단·SUV·수입차를 안전하게 로드탁송합니다.</p>
+                <ul class="v-tags"><li>세단·SUV</li><li>수입차</li><li>자택·목적지 이동</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card v-card-wide" tabindex="0" role="button" aria-label="트럭·화물·특수차량 사진 크게 보기" data-lightbox data-num="02" data-title="트럭 · 화물 · 특수차량" data-desc="트럭, 화물, 각종 특수차량 탁송 경력을 보유하고 있습니다. 차종과 이동 구간을 알려주시면 상담해 드립니다." data-tags="트럭·화물|특수차량" data-credit="대신탁송 제공" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/trucks-1200.jpg" alt="줄지어 주차된 화물 트럭들" width="1200" height="760" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">02</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>트럭 · 화물 · 특수차량</h3>
+                <p>트럭, 화물, 각종 특수차량 탁송 경력을 보유하고 있습니다.</p>
+                <ul class="v-tags"><li>트럭·화물</li><li>특수차량</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="군용·전술차량 사진 크게 보기" data-lightbox data-num="03" data-title="군용 · 전술차량" data-desc="각종 군용 차량탁송 경력 · 각종 전술차량 가능. 보안규정을 준수하는 군 친화적 탁송 서비스입니다." data-tags="군용·전술차량|보안규정 준수|군 친화적" data-credit="대신탁송 제공" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/military-vehicle-1200.jpg" alt="야지에 주차된 군용 전술차량" width="1200" height="606" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">03</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>군용 · 전술차량</h3>
+                <p>각종 군용 차량탁송 경력 · 각종 전술차량 가능. 보안규정을 준수하는 군 친화적 탁송 서비스입니다.</p>
+                <ul class="v-tags"><li>군용·전술차량</li><li>보안규정 준수</li><li>군 친화적</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="카캐리어 사진 크게 보기" data-lightbox data-num="04" data-title="카캐리어" data-desc="차량 여러 대를 한 번에 실어 나르는 카캐리어 트럭으로 다수 차량을 탁송합니다." data-tags="다수 차량|카캐리어 트럭" data-credit="Photo: Syced / Wikimedia Commons (CC0)" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/car-carrier.jpg" alt="여러 대의 차량을 싣고 도로를 달리는 카캐리어 트럭" width="1200" height="904" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">04</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>카캐리어</h3>
+                <p>차량 여러 대를 한 번에 실어 나르는 카캐리어 트럭으로 다수 차량을 탁송합니다.</p>
+                <ul class="v-tags"><li>다수 차량</li><li>카캐리어 트럭</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="소방차 사진 크게 보기" data-lightbox data-num="05" data-title="소방차" data-desc="소방차 등 긴급·특수 차량도 차종과 규격에 맞춰 안전하게 탁송합니다." data-tags="소방차|긴급차량|특수차량" data-credit="Photo: Ilya Plekhanov / Wikimedia Commons (CC BY-SA 4.0)" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/fire-truck.jpg" alt="소방서 앞에 주차된 빨간 소방차" width="1200" height="800" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">05</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>소방차</h3>
+                <p>소방차 등 긴급·특수 차량도 차종과 규격에 맞춰 안전하게 탁송합니다.</p>
+                <ul class="v-tags"><li>소방차</li><li>긴급차량</li><li>특수차량</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="솔라티 사진 크게 보기" data-lightbox data-num="06" data-title="솔라티" data-desc="현대 솔라티 승합차량을 차량 상태와 규격에 맞춰 안전하게 탁송합니다." data-tags="현대 솔라티|승합차량" data-credit="Photo: Benespit / Wikimedia Commons (CC BY-SA 4.0)" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/van-solati.jpg" alt="야외에 주차된 검은색 현대 솔라티 승합차" width="1200" height="682" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">06</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>솔라티</h3>
+                <p>현대 솔라티 승합차량을 차량 상태와 규격에 맞춰 안전하게 탁송합니다.</p>
+                <ul class="v-tags"><li>현대 솔라티</li><li>승합차량</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="스타리아 사진 크게 보기" data-lightbox data-num="07" data-title="스타리아" data-desc="현대 스타리아 승합·밴 차량을 목적지까지 안전하게 탁송합니다." data-tags="현대 스타리아|승합·밴" data-credit="Photo: Alexander Migl / Wikimedia Commons (CC BY-SA 4.0)" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/van-staria.jpg" alt="전시장 앞에 주차된 짙은 회색 현대 스타리아" width="1200" height="801" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">07</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>스타리아</h3>
+                <p>현대 스타리아 승합·밴 차량을 목적지까지 안전하게 탁송합니다.</p>
+                <ul class="v-tags"><li>현대 스타리아</li><li>승합·밴</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="카운티 차량 사진 크게 보기" data-lightbox data-num="08" data-title="카운티 차량" data-desc="현대 카운티 미니버스·승합차량을 규격에 맞춰 안전하게 탁송합니다." data-tags="현대 카운티|미니버스" data-credit="Photo: Damian B Oh / Wikimedia Commons (CC BY-SA 4.0)" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/county-bus.jpg" alt="도심 도로를 달리는 검은색 현대 카운티 미니버스" width="1200" height="900" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">08</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>카운티 차량</h3>
+                <p>현대 카운티 미니버스·승합차량을 규격에 맞춰 안전하게 탁송합니다.</p>
+                <ul class="v-tags"><li>현대 카운티</li><li>미니버스</li></ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-card" tabindex="0" role="button" aria-label="렉카를 이용한 탁송 사진 크게 보기" data-lightbox data-num="09" data-title="렉카를 이용한 탁송" data-desc="운행이 어렵거나 이동이 불가한 차량은 렉카를 이용해 안전하게 탁송합니다." data-tags="렉카|견인 탁송" data-credit="Photo: Rasbak / Wikimedia Commons (CC BY-SA 3.0)" data-reveal>
+            <div class="v-card-inner">
+              <div class="v-media">
+                <img src="./assets/tow-truck.jpg" alt="렉카 트럭에 실려 이동하는 승용차" width="1200" height="900" loading="lazy" decoding="async">
+                <span class="v-num" aria-hidden="true">09</span>
+                <span class="v-sheen" aria-hidden="true"></span>
+                <span class="v-zoom" aria-hidden="true">+</span>
+              </div>
+              <div class="v-body">
+                <h3>렉카를 이용한 탁송</h3>
+                <p>운행이 어렵거나 이동이 불가한 차량은 렉카를 이용해 안전하게 탁송합니다.</p>
+                <ul class="v-tags"><li>렉카</li><li>견인 탁송</li></ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="gallery-note" data-reveal>찾으시는 차종이 없어도 상담해 주세요 — <a href="tel:01077590652">탁송 010-7759-0652</a></p>
+      </div>
+    </section>
+
+    <!-- ============================== 군용·전술차량 ============================== -->
+    <section class="section section-military" id="military" aria-labelledby="militaryTitle">
+      <div class="container military-grid">
+        <div class="military-copy" data-reveal>
+          <p class="eyebrow eyebrow-light"><span>03</span>MILITARY &amp; TACTICAL VEHICLE</p>
+          <h2 id="militaryTitle">군용·전술차량 <em class="gold-text">전문 탁송</em></h2>
+          <p class="military-lead">각종 군용 차량탁송 경력과 보안규정 준수로, 군 친화적인 탁송 서비스를 제공합니다.</p>
+
+          <ul class="military-points" data-stagger>
+            <li>
+              <span class="mp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+              <div><strong>각종 군용 차량탁송 경력</strong><p>군용 차량 탁송 경력을 보유하고 있습니다.</p></div>
+            </li>
+            <li>
+              <span class="mp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></span>
+              <div><strong>각종 전술차량 가능</strong><p>다양한 전술차량 탁송이 가능합니다.</p></div>
+            </li>
+            <li>
+              <span class="mp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+              <div><strong>보안규정 준수</strong><p>보안규정을 준수하여 탁송합니다.</p></div>
+            </li>
+            <li>
+              <span class="mp-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 21s-7-4.6-7-10.5V5.5L12 3l7 2.5v5C19 16.4 12 21 12 21z"/><path d="m9 11.5 2 2 4-4"/></svg></span>
+              <div><strong>군 친화적 탁송 서비스</strong><p>군 친화적인 탁송 서비스를 제공합니다.</p></div>
+            </li>
+          </ul>
+
+          <div class="military-cta">
+            <a class="btn btn-gold btn-lg btn-shine" href="tel:01077590652">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              전화 상담 010-7759-0652
+            </a>
+            <a class="btn btn-outline-gold btn-lg" href="#showroom">차종 갤러리 보기</a>
+          </div>
+        </div>
+
+        <figure class="military-media" data-reveal style="--reveal-delay: 140ms">
+          <img src="./assets/military-vehicle-1200.jpg" alt="야지에 주차된 군용 전술차량" width="1200" height="606" loading="lazy" decoding="async" data-parallax>
+          <figcaption>각종 군용·전술차량 탁송</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== 대리운전 ============================== -->
+    <section class="section section-daeri" id="daeri" aria-labelledby="daeriTitle">
+      <div class="container daeri-grid">
+        <div class="daeri-copy" data-reveal>
+          <p class="eyebrow eyebrow-light"><span>04</span>DESIGNATED DRIVER SERVICE</p>
+          <h2 id="daeriTitle">대리운전 <em class="gold-text">카드탁송대리운전</em></h2>
+          <p class="daeri-lead">대리운전 및 차량 탁송 서비스를 전문으로 제공하는 운송 서비스입니다. 고객이 안전하고 편리하게 차량을 이동할 수 있도록 <strong>숙련된 기사</strong>와 <strong>안정적인 배차 시스템</strong>을 통해 서비스를 제공하고 있습니다.</p>
+
+          <ul class="daeri-features" data-stagger>
+            <li>
+              <span class="df-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+              <div><strong>카드결제 가능</strong><span>카드결제로 편리하게 이용</span></div>
+            </li>
+            <li>
+              <span class="df-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg></span>
+              <div><strong>법인 월말정산 가능</strong><span>법인 고객 월말 정산 지원</span></div>
+            </li>
+            <li>
+              <span class="df-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
+              <div><strong>숙련된 기사</strong><span>경험 많은 기사가 안전하게 배차</span></div>
+            </li>
+            <li>
+              <span class="df-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><strong>안정적인 배차 시스템</strong><span>빠르고 안정적인 배차</span></div>
+            </li>
+          </ul>
+
+          <div class="daeri-actions">
+            <a class="btn btn-gold btn-lg btn-shine btn-pulse daeri-phone-btn" href="tel:15881167">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span class="btn-call-text"><small>대리운전 대표번호</small><strong>1588-1167</strong></span>
+            </a>
+            <a class="btn btn-play btn-lg btn-app-pulse" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4.5v15l12-7.5z"/></svg>
+              <span class="btn-call-text"><small>GOOGLE PLAY</small><strong>앱 설치 · 접수</strong></span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="daeri-app-card" data-reveal style="--reveal-delay: 160ms" aria-label="카드탁송대리운전 앱 안내">
+          <span class="dac-glow" aria-hidden="true"></span>
+          <div class="dac-top">
+            <span class="dac-badge">APP</span>
+            <span class="dac-store">Google Play</span>
+          </div>
+          <div class="dac-app">
+            <span class="dac-icon" aria-hidden="true">카</span>
+            <div>
+              <strong class="dac-name">카드탁송대리운전</strong>
+              <span class="dac-cat">대리운전 · 차량 탁송</span>
+            </div>
+          </div>
+          <ul class="dac-list">
+            <li>대리운전 및 차량 탁송 전문 서비스</li>
+            <li>숙련된 기사 · 안정적인 배차 시스템</li>
+            <li>카드결제 및 법인 월말정산 가능</li>
+          </ul>
+          <a class="btn btn-gold btn-block btn-shine btn-app-pulse" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer">Google Play에서 앱 설치하기 <span aria-hidden="true">→</span></a>
+          <p class="dac-note">앱으로 대리운전 · 차량 탁송을 간편하게 접수하세요.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== 진행 절차 ============================== -->
+    <section class="section section-process" id="process" aria-labelledby="processTitle">
+      <div class="container">
+        <header class="section-head centered" data-reveal>
+          <p class="eyebrow eyebrow-dark"><span>05</span>DELIVERY PROCESS</p>
+          <h2 id="processTitle">탁송 진행 절차</h2>
+          <p class="section-desc">시간 예약부터 완료 보고까지, 5단계로 진행합니다.</p>
+        </header>
+
+        <div class="process-wrap" id="processWrap">
+          <div class="process-line" aria-hidden="true"><span id="processLineFill"></span></div>
+          <ol class="process-list">
+            <li class="process-step is-active" data-reveal>
+              <span class="step-num">01</span>
+              <span class="step-label">STEP 1</span>
+              <h3>시간예약 / 기사님 배치</h3>
+              <p>희망하시는 일시에 맞춰 기사님을 배치합니다.</p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="step-num">02</span>
+              <span class="step-label">STEP 2</span>
+              <h3>차량검수 및 인수</h3>
+              <p>차량 상태를 확인하고 인수합니다.</p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="step-num">03</span>
+              <span class="step-label">STEP 3</span>
+              <h3>차량탁송</h3>
+              <p>목적지까지 안전하게 탁송합니다.</p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="step-num">04</span>
+              <span class="step-label">STEP 4</span>
+              <h3>차량인계 / 탁송료 결제</h3>
+              <p>차량을 인계하고 탁송료를 결제합니다.</p>
+            </li>
+            <li class="process-step" data-reveal>
+              <span class="step-num">05</span>
+              <span class="step-label">STEP 5</span>
+              <h3>고객님께 완료 보고</h3>
+              <p>탁송 완료를 고객님께 보고합니다.</p>
+            </li>
+          </ol>
+        </div>
+
+        <p class="process-note" data-reveal>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          단계별 상태 확인 및 완료 보고
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== 안전·보험 ============================== -->
+    <section class="section section-safety" id="safety" aria-labelledby="safetyTitle">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow eyebrow-light"><span>06</span>SAFETY &amp; RESPONSIBILITY</p>
+          <h2 id="safetyTitle">안전관리 · 사고처리 · 보험 안내</h2>
+          <p class="section-desc">대신탁송의 사고관리는 엄격한 관리체계를 갖추고 있습니다.</p>
+        </header>
+
+        <div class="safety-grid" data-stagger>
+          <article class="safety-card">
+            <span class="safety-num" aria-hidden="true">01</span>
+            <div>
+              <h3>사고처리 완료까지 연결 지원</h3>
+              <p>고객의 사고처리가 끝날 때까지 해당 기사와의 사고처리가 완벽하게 이루어질 수 있도록 연결 지원합니다.</p>
+            </div>
+          </article>
+          <article class="safety-card">
+            <span class="safety-num" aria-hidden="true">02</span>
+            <div>
+              <h3>사고 기사 사내 안전교육 재실시</h3>
+              <p>사고가 발생한 해당 기사는 사내 안전교육을 재실시합니다.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="policy-grid">
+          <div class="policy-card" data-reveal>
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>보험 보상 한도</h3>
+            <div class="table-wrap">
+              <table>
+                <caption class="sr-only">보험 보상 한도 안내</caption>
+                <thead><tr><th scope="col">담보</th><th scope="col">보상 한도</th></tr></thead>
+                <tbody id="insuranceRows">
+                  <tr><th scope="row">대인배상</th><td><span class="tbd">상담 시 증권 안내</span></td></tr>
+                  <tr><th scope="row">대물배상</th><td><span class="tbd">상담 시 증권 안내</span></td></tr>
+                  <tr><th scope="row">자기차량손해</th><td><span class="tbd">상담 시 증권 안내</span></td></tr>
+                  <tr><th scope="row">자기신체사고</th><td><span class="tbd">상담 시 증권 안내</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="policy-note" id="insuranceNotice">보험 가입 내역과 보상 한도는 상담 시 보험 증권으로 확인하실 수 있습니다.</p>
+          </div>
+
+          <div class="policy-card" data-reveal style="--reveal-delay: 120ms">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>과태료 · 범칙금 처리</h3>
+            <div class="table-wrap">
+              <table>
+                <caption class="sr-only">과태료·범칙금 처리 원칙 안내</caption>
+                <thead><tr><th scope="col">구분</th><th scope="col">처리 원칙</th></tr></thead>
+                <tbody id="fineRows">
+                  <tr><th scope="row">과태료·범칙금 발생 시</th><td><span class="tbd">상담 시 안내</span></td></tr>
+                  <tr><th scope="row">선지급(보전) 여부</th><td><span class="tbd">상담 시 안내</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="policy-note" id="fineNotice">과태료·범칙금 처리 기준은 상담 시 안내해 드립니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CTA 배너 ============================== -->
+    <section class="cta-band" aria-labelledby="ctaTitle">
+      <div class="cta-bg" aria-hidden="true">
+        <img src="./assets/cta-traffic-1600.jpg"
+             srcset="./assets/cta-traffic-800.jpg 800w, ./assets/cta-traffic-1600.jpg 1600w"
+             sizes="100vw" width="1600" height="811" alt="" loading="lazy" data-parallax>
+      </div>
+      <div class="container cta-inner">
+        <div data-reveal>
+          <p class="eyebrow eyebrow-light centered-eyebrow">READY TO MOVE</p>
+          <h2 id="ctaTitle">지금 탁송이 필요하신가요?</h2>
+          <p>차종과 출발지·도착지를 알려주시면 바로 상담해 드립니다.</p>
+        </div>
+        <div class="cta-actions" data-reveal style="--reveal-delay: 120ms">
+          <a class="btn btn-gold btn-lg btn-shine btn-call" href="tel:01077590652">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="btn-call-text"><small>차량 탁송 · 대신탁송</small><strong>010-7759-0652</strong></span>
+          </a>
+          <a class="btn btn-outline-gold btn-lg btn-call" href="tel:15881167">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="btn-call-text"><small>대리운전 · 카드탁송대리운전</small><strong>1588-1167</strong></span>
+          </a>
+          <a class="btn btn-outline-gold btn-lg" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4.5v15l12-7.5z"/></svg>
+            앱 설치 · 접수
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== 푸터 ============================== -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="대신탁송 홈으로">
+          <span class="brand-mark" aria-hidden="true">DS</span>
+          <span class="brand-name">대신탁송<small>DAESHIN TAKSONG</small></span>
+        </a>
+        <p>전국 차량탁송 · 군용·전술차량 전문<br>믿고 맡기는 대신탁송</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="푸터 메뉴">
+        <a href="#services">차량탁송</a>
+        <a href="#showroom">차종갤러리</a>
+        <a href="#military">군용탁송</a>
+        <a href="#daeri">대리운전</a>
+        <a href="#process">진행절차</a>
+        <a href="#safety">안전·보험</a>
+      </nav>
+
+      <div class="footer-contact">
+        <div class="fc-row">
+          <span class="fc-label">차량 탁송 · 대신탁송</span>
+          <a href="tel:01077590652" data-cfg="contact.phoneDisplay">010-7759-0652</a>
+        </div>
+        <div class="fc-row">
+          <span class="fc-label">대리운전 · 카드탁송대리운전</span>
+          <a href="tel:15881167" data-cfg="contact.daeriDisplay">1588-1167</a>
+        </div>
+      </div>
     </div>
-    <div class="desktop-only">
-      <label for="txtEndAddress1">도착지 주소:</label>
-      <input type="text" id="txtEndAddress1" placeholder="도착지 주소 입력" onclick="openDaumPostcode('end')">
+
+    <div class="container footer-info">
+      <dl>
+        <div><dt>상호</dt><dd data-cfg="brand.nameFull">주식회사 대신탁송</dd></div>
+        <div><dt>대표자</dt><dd data-cfg="company.ceo">신동혁</dd></div>
+        <div><dt>사업자등록번호</dt><dd data-cfg="company.bizNumber">302-87-00590</dd></div>
+        <div><dt>주소</dt><dd data-cfg="company.address">경기도 시흥시 중심상가로 146, 502호(정왕동 한일프라자)</dd></div>
+        <div><dt>팩스</dt><dd data-cfg="contact.fax">031-319-0630</dd></div>
+        <div><dt>이메일</dt><dd><a href="mailto:sdsksdsf@naver.com" data-cfg="contact.email">sdsksdsf@naver.com</a></dd></div>
+      </dl>
+      <p class="copyright">COPYRIGHT <span data-cfg="company.copyrightYear">2025</span> 주식회사 대신탁송 ALL RIGHTS RESERVED</p>
     </div>
-    <button id="calculateDistanceBtn" class="desktop-only" onclick="openDaumMap()">거리 측정</button>
-    <div>
-      <label for="manualDistance">직접 입력 거리 (km):</label>
-      <input type="number" id="manualDistance" placeholder="거리를 입력하세요">
+
+    <div class="container footer-credits">
+      차종 사진 출처: <a href="https://commons.wikimedia.org/wiki/File:Scania_S-series_car_carrier_in_Tokyo.jpg" target="_blank" rel="noopener noreferrer">Syced (CC0)</a> ·
+      <a href="https://commons.wikimedia.org/wiki/File:Woori_Fire_Fighting_truck_in_Gangneung.jpg" target="_blank" rel="noopener noreferrer">Ilya Plekhanov (CC BY-SA 4.0)</a> ·
+      <a href="https://commons.wikimedia.org/wiki/File:00_hyundai_solati_1.jpg" target="_blank" rel="noopener noreferrer">Benespit (CC BY-SA 4.0)</a> ·
+      <a href="https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Leonberg_2022_1X7A0432.jpg" target="_blank" rel="noopener noreferrer">Alexander Migl (CC BY-SA 4.0)</a> ·
+      <a href="https://commons.wikimedia.org/wiki/File:Hyundai_County_New_Breeze_Black_Diplomatic_(1).jpg" target="_blank" rel="noopener noreferrer">Damian B Oh (CC BY-SA 4.0)</a> ·
+      <a href="https://commons.wikimedia.org/wiki/File:Bergingstruck_met_auto_(tow_truck_with_car).jpg" target="_blank" rel="noopener noreferrer">Rasbak (CC BY-SA 3.0)</a> — Wikimedia Commons
     </div>
-    <button id="calculatePriceBtn" onclick="calculatePrice()">가격 계산</button>
-    <div id="priceResult">예상 가격: <span id="estimatedPrice">0</span> 원</div>
-  </div>
-  <footer>  
-    <ul>
-      <li>주식회사 대신탁송</li>
-      <li>대표자 : 신동혁</li>
-      <li>주소 : 경기도 시흥시 중심상가로 146, 502호(정왕동 한일프라자)</li>
-      <li>전화 : 010-7759-0652</li>
-      <li>팩스 : 031-319-0630</li>
-      </ul>
-      <ul>
-        <li>사업자등록번호 : 302-87-00590</li>
-        <li>E-MAIL : sdsksdsf@naver.com</li>
-      <li>COPYRIGHT 2025 주식회사 대신탁송 ALL RIGHTS RESERVED</li>
-      </ul>
   </footer>
+
+  <!-- ============================== 모바일 하단 고정 바 ============================== -->
+  <div class="mobile-cta" aria-label="빠른 상담">
+    <a class="mcta mcta-takosng" href="tel:01077590652"><small>탁송</small><strong>010-7759-0652</strong></a>
+    <a class="mcta mcta-daeri" href="tel:15881167"><small>대리</small><strong>1588-1167</strong></a>
+    <a class="mcta mcta-app" href="https://play.google.com/store/apps/details?id=com.logisoft.call_2888" target="_blank" rel="noopener noreferrer"><small>Google Play</small><strong>앱 접수</strong></a>
+  </div>
+
+  <!-- ============================== 라이트박스 ============================== -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-backdrop" data-lb-close></div>
+    <div class="lb-dialog" role="document">
+      <button class="lb-close" id="lbClose" type="button" aria-label="닫기">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <figure class="lb-figure">
+        <div class="lb-media">
+          <img id="lbImg" src="./assets/showroom-sedan.jpg" alt="">
+          <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="이전 차종"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="다음 차종"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+        <figcaption class="lb-caption">
+          <span class="lb-num" id="lbNum">01 / 09</span>
+          <h3 id="lbTitle">차종</h3>
+          <p id="lbDesc"></p>
+          <ul class="lb-tags" id="lbTags"></ul>
+          <span class="lb-credit" id="lbCredit"></span>
+          <a class="btn btn-gold lb-call" id="lbCall" href="tel:01077590652">이 차종으로 탁송 전화 010-7759-0652</a>
+          <div class="lb-inline-nav">
+            <button class="btn btn-outline-gold" id="lbPrevInline" type="button">‹ 이전</button>
+            <button class="btn btn-outline-gold" id="lbNextInline" type="button">다음 ›</button>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/app.js"></script>
 </body>
 </html>
-
-
-
